@@ -1,0 +1,214 @@
+/* ========== GLOBAL STYLES ========== */
+
+
+/* Element Selector */
+
+body {
+    background: #f4f6f9;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* ========== HEADER ========== */
+
+header {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    letter-spacing: 1px;
+}
+
+
+/* ========== NAVBAR ========== */
+
+
+/* ========== SIMPLE NAVBAR ========== */
+
+nav {
+    border-bottom: 1px solid #ddd;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+    background: none;
+    /* removed color */
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+
+/* Simple hover effect */
+
+nav ul li a:hover {
+    color: #007bff;
+}
+
+
+/* ========== MAIN CONTAINER ========== */
+
+
+/* Class Selector */
+
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+/* ========== INPUT SECTION ========== */
+
+
+/* ID Selector */
+
+#taskInput {
+    padding: 12px;
+    width: 70%;
+    border-radius: 6px;
+    outline: none;
+}
+
+
+/* Attribute Selector */
+
+input[type="text"] {
+    border: 1px solid #ccc;
+}
+
+
+/* ========== BUTTONS ========== */
+
+button {
+    padding: 10px 12px;
+    margin: 5px;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    background: #e0e0e0;
+    transition: 0.3s;
+}
+
+
+/* Pseudo-class */
+
+button:hover {
+    background: #007bff;
+    color: white;
+    transform: scale(1.05);
+}
+
+
+/* ========== FILTER BUTTONS ========== */
+
+.filters {
+    text-align: center;
+    margin: 15px 0;
+}
+
+
+/* ========== TASK LIST ========== */
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    background: #f9f9f9;
+    border-left: 5px solid #007bff;
+    transition: 0.3s;
+}
+
+
+/* Hover animation */
+
+li:hover {
+    transform: translateX(5px);
+}
+
+
+/* Completed Task */
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+    opacity: 0.7;
+}
+
+
+/* ========== CONTROLS ========== */
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+
+/* ========== FOOTER (IMPROVED) ========== */
+
+footer {
+    background: #1e1e2f;
+    color: #ccc;
+    text-align: center;
+    padding: 15px 10px;
+    margin-top: 40px;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    border-top: 2px solid #007bff;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+/* Subtle hover */
+
+footer:hover {
+    color: #fff;
+    transition: 0.3s;
+}
+
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+@media (max-width: 600px) {
+    #taskInput {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    button {
+        width: 100%;
+    }
+    .controls {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
